@@ -1,0 +1,28 @@
+/* Overrides to make particles background transparent and behind content */
+#particles-js{
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  background: transparent !important;
+  z-index: 0;
+}
+#particles-js > .particles-js-canvas-el{
+  width: 100% !important;
+  height: 100% !important;
+  display: block;
+  background: transparent !important;
+}
+/* Don't force `position: relative` on all direct children — it breaks `position: sticky`.
+   Keep only the stacking context so particles remain behind content. */
+body > *:not(#particles-js){
+  z-index: 1;
+}
+
+/* Ensure footer and site footer components sit above the particles canvas */
+footer, .site-footer {
+  position: relative;
+  z-index: 3;
+}

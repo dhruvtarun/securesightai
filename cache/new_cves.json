@@ -1,0 +1,394 @@
+[
+    {
+        "id": "CVE-2025-61729",
+        "published": "2026-02-25T04:51:07",
+        "modified": null,
+        "cvss": "3.1",
+        "summary": "{\"document\":{\"aggregate_severity\":{\"namespace\":\"https:\\/\\/access.redhat.com\\/security\\/updates\\/classification\\/\",\"text\":\"Important\"},\"category\":\"csaf_security_advisory\",\"csaf_version\":\"2.0\",\"distribu...",
+        "href": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-61729"
+    },
+    {
+        "id": "CVE-2025-58183",
+        "published": "2026-02-25T04:51:07",
+        "modified": null,
+        "cvss": "3.1",
+        "summary": "{\"document\":{\"aggregate_severity\":{\"namespace\":\"https:\\/\\/access.redhat.com\\/security\\/updates\\/classification\\/\",\"text\":\"Important\"},\"category\":\"csaf_security_advisory\",\"csaf_version\":\"2.0\",\"distribu...",
+        "href": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-58183"
+    },
+    {
+        "id": "CVE-2025-61726",
+        "published": "2026-02-25T04:51:06",
+        "modified": null,
+        "cvss": "4.0",
+        "summary": "{\"document\":{\"aggregate_severity\":{\"namespace\":\"https:\\/\\/access.redhat.com\\/security\\/updates\\/classification\\/\",\"text\":\"Important\"},\"category\":\"csaf_security_advisory\",\"csaf_version\":\"2.0\",\"distribu...",
+        "href": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-61726"
+    },
+    {
+        "id": "CVE-2025-68121",
+        "published": "2026-02-25T04:51:06",
+        "modified": null,
+        "cvss": "4.0",
+        "summary": "{\"document\":{\"aggregate_severity\":{\"namespace\":\"https:\\/\\/access.redhat.com\\/security\\/updates\\/classification\\/\",\"text\":\"Important\"},\"category\":\"csaf_security_advisory\",\"csaf_version\":\"2.0\",\"distribu...",
+        "href": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-68121"
+    },
+    {
+        "id": "CVE-2026-25639",
+        "published": "2026-02-25T04:51:04",
+        "modified": null,
+        "cvss": "1.73",
+        "summary": "{\"document\":{\"aggregate_severity\":{\"namespace\":\"https:\\/\\/access.redhat.com\\/security\\/updates\\/classification\\/\",\"text\":\"Important\"},\"category\":\"csaf_security_advisory\",\"csaf_version\":\"2.0\",\"distribu...",
+        "href": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-25639"
+    },
+    {
+        "id": "CVE-2025-13465",
+        "published": "2026-02-25T04:51:03",
+        "modified": null,
+        "cvss": "8.10",
+        "summary": "{\"document\":{\"aggregate_severity\":{\"namespace\":\"https:\\/\\/access.redhat.com\\/security\\/updates\\/classification\\/\",\"text\":\"Important\"},\"category\":\"csaf_security_advisory\",\"csaf_version\":\"2.0\",\"distribu...",
+        "href": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-13465"
+    },
+    {
+        "id": "CVE-2025-66564",
+        "published": "2026-02-25T04:51:03",
+        "modified": null,
+        "cvss": "8.10",
+        "summary": "{\"document\":{\"aggregate_severity\":{\"namespace\":\"https:\\/\\/access.redhat.com\\/security\\/updates\\/classification\\/\",\"text\":\"Important\"},\"category\":\"csaf_security_advisory\",\"csaf_version\":\"2.0\",\"distribu...",
+        "href": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-66564"
+    },
+    {
+        "id": "CVE-2026-22029",
+        "published": "2026-02-25T04:51:03",
+        "modified": null,
+        "cvss": "8.10",
+        "summary": "{\"document\":{\"aggregate_severity\":{\"namespace\":\"https:\\/\\/access.redhat.com\\/security\\/updates\\/classification\\/\",\"text\":\"Important\"},\"category\":\"csaf_security_advisory\",\"csaf_version\":\"2.0\",\"distribu...",
+        "href": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-22029"
+    },
+    {
+        "id": "CVE-2025-47907",
+        "published": "2026-02-25T04:51:02",
+        "modified": null,
+        "cvss": "1.4",
+        "summary": "{\"document\":{\"aggregate_severity\":{\"namespace\":\"https:\\/\\/access.redhat.com\\/security\\/updates\\/classification\\/\",\"text\":\"Important\"},\"category\":\"csaf_security_advisory\",\"csaf_version\":\"2.0\",\"distribu...",
+        "href": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-47907"
+    },
+    {
+        "id": "CVE-2025-52881",
+        "published": "2026-02-25T04:51:02",
+        "modified": null,
+        "cvss": "1.4",
+        "summary": "{\"document\":{\"aggregate_severity\":{\"namespace\":\"https:\\/\\/access.redhat.com\\/security\\/updates\\/classification\\/\",\"text\":\"Important\"},\"category\":\"csaf_security_advisory\",\"csaf_version\":\"2.0\",\"distribu...",
+        "href": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-52881"
+    },
+    {
+        "id": "CVE-2019-16884",
+        "published": "2026-02-25T04:51:02",
+        "modified": null,
+        "cvss": "1.4",
+        "summary": "{\"document\":{\"aggregate_severity\":{\"namespace\":\"https:\\/\\/access.redhat.com\\/security\\/updates\\/classification\\/\",\"text\":\"Important\"},\"category\":\"csaf_security_advisory\",\"csaf_version\":\"2.0\",\"distribu...",
+        "href": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2019-16884"
+    },
+    {
+        "id": "CVE-2025-64756",
+        "published": "2026-02-25T04:51:02",
+        "modified": null,
+        "cvss": "8.10",
+        "summary": "{\"document\":{\"aggregate_severity\":{\"namespace\":\"https:\\/\\/access.redhat.com\\/security\\/updates\\/classification\\/\",\"text\":\"Important\"},\"category\":\"csaf_security_advisory\",\"csaf_version\":\"2.0\",\"distribu...",
+        "href": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-64756"
+    },
+    {
+        "id": "CVE-2025-65945",
+        "published": "2026-02-25T04:51:02",
+        "modified": null,
+        "cvss": "8.10",
+        "summary": "{\"document\":{\"aggregate_severity\":{\"namespace\":\"https:\\/\\/access.redhat.com\\/security\\/updates\\/classification\\/\",\"text\":\"Important\"},\"category\":\"csaf_security_advisory\",\"csaf_version\":\"2.0\",\"distribu...",
+        "href": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-65945"
+    },
+    {
+        "id": "CVE-2025-66418",
+        "published": "2026-02-25T04:51:02",
+        "modified": null,
+        "cvss": "8.10",
+        "summary": "{\"document\":{\"aggregate_severity\":{\"namespace\":\"https:\\/\\/access.redhat.com\\/security\\/updates\\/classification\\/\",\"text\":\"Important\"},\"category\":\"csaf_security_advisory\",\"csaf_version\":\"2.0\",\"distribu...",
+        "href": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-66418"
+    },
+    {
+        "id": "CVE-2025-66471",
+        "published": "2026-02-25T04:51:02",
+        "modified": null,
+        "cvss": "8.10",
+        "summary": "{\"document\":{\"aggregate_severity\":{\"namespace\":\"https:\\/\\/access.redhat.com\\/security\\/updates\\/classification\\/\",\"text\":\"Important\"},\"category\":\"csaf_security_advisory\",\"csaf_version\":\"2.0\",\"distribu...",
+        "href": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-66471"
+    },
+    {
+        "id": "CVE-2026-21441",
+        "published": "2026-02-25T04:51:02",
+        "modified": null,
+        "cvss": "8.10",
+        "summary": "{\"document\":{\"aggregate_severity\":{\"namespace\":\"https:\\/\\/access.redhat.com\\/security\\/updates\\/classification\\/\",\"text\":\"Important\"},\"category\":\"csaf_security_advisory\",\"csaf_version\":\"2.0\",\"distribu...",
+        "href": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-21441"
+    },
+    {
+        "id": "CVE-2026-22774",
+        "published": "2026-02-25T04:51:02",
+        "modified": null,
+        "cvss": "8.10",
+        "summary": "{\"document\":{\"aggregate_severity\":{\"namespace\":\"https:\\/\\/access.redhat.com\\/security\\/updates\\/classification\\/\",\"text\":\"Important\"},\"category\":\"csaf_security_advisory\",\"csaf_version\":\"2.0\",\"distribu...",
+        "href": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-22774"
+    },
+    {
+        "id": "CVE-2026-22775",
+        "published": "2026-02-25T04:51:02",
+        "modified": null,
+        "cvss": "8.10",
+        "summary": "{\"document\":{\"aggregate_severity\":{\"namespace\":\"https:\\/\\/access.redhat.com\\/security\\/updates\\/classification\\/\",\"text\":\"Important\"},\"category\":\"csaf_security_advisory\",\"csaf_version\":\"2.0\",\"distribu...",
+        "href": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-22775"
+    },
+    {
+        "id": "CVE-2026-23745",
+        "published": "2026-02-25T04:51:02",
+        "modified": null,
+        "cvss": "8.10",
+        "summary": "{\"document\":{\"aggregate_severity\":{\"namespace\":\"https:\\/\\/access.redhat.com\\/security\\/updates\\/classification\\/\",\"text\":\"Important\"},\"category\":\"csaf_security_advisory\",\"csaf_version\":\"2.0\",\"distribu...",
+        "href": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-23745"
+    },
+    {
+        "id": "CVE-2026-23950",
+        "published": "2026-02-25T04:51:02",
+        "modified": null,
+        "cvss": "8.10",
+        "summary": "{\"document\":{\"aggregate_severity\":{\"namespace\":\"https:\\/\\/access.redhat.com\\/security\\/updates\\/classification\\/\",\"text\":\"Important\"},\"category\":\"csaf_security_advisory\",\"csaf_version\":\"2.0\",\"distribu...",
+        "href": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-23950"
+    },
+    {
+        "id": "CVE-2025-47913",
+        "published": "2026-02-25T04:51:01",
+        "modified": null,
+        "cvss": "1.2",
+        "summary": "{\"document\":{\"aggregate_severity\":{\"namespace\":\"https:\\/\\/access.redhat.com\\/security\\/updates\\/classification\\/\",\"text\":\"Important\"},\"category\":\"csaf_security_advisory\",\"csaf_version\":\"2.0\",\"distribu...",
+        "href": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-47913"
+    },
+    {
+        "id": "CVE-2025-66506",
+        "published": "2026-02-25T04:51:01",
+        "modified": null,
+        "cvss": "1.2",
+        "summary": "{\"document\":{\"aggregate_severity\":{\"namespace\":\"https:\\/\\/access.redhat.com\\/security\\/updates\\/classification\\/\",\"text\":\"Important\"},\"category\":\"csaf_security_advisory\",\"csaf_version\":\"2.0\",\"distribu...",
+        "href": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-66506"
+    },
+    {
+        "id": "CVE-2026-22772",
+        "published": "2026-02-25T04:51:01",
+        "modified": null,
+        "cvss": "1.2",
+        "summary": "{\"document\":{\"aggregate_severity\":{\"namespace\":\"https:\\/\\/access.redhat.com\\/security\\/updates\\/classification\\/\",\"text\":\"Important\"},\"category\":\"csaf_security_advisory\",\"csaf_version\":\"2.0\",\"distribu...",
+        "href": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-22772"
+    },
+    {
+        "id": "CVE-2026-21721",
+        "published": "2026-02-25T04:51:00",
+        "modified": null,
+        "cvss": "4.0",
+        "summary": "{\"document\":{\"aggregate_severity\":{\"namespace\":\"https:\\/\\/access.redhat.com\\/security\\/updates\\/classification\\/\",\"text\":\"Important\"},\"category\":\"csaf_security_advisory\",\"csaf_version\":\"2.0\",\"distribu...",
+        "href": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-21721"
+    },
+    {
+        "id": "CVE-2025-61728",
+        "published": "2026-02-25T04:51:00",
+        "modified": null,
+        "cvss": "4.0",
+        "summary": "{\"document\":{\"aggregate_severity\":{\"namespace\":\"https:\\/\\/access.redhat.com\\/security\\/updates\\/classification\\/\",\"text\":\"Important\"},\"category\":\"csaf_security_advisory\",\"csaf_version\":\"2.0\",\"distribu...",
+        "href": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-61728"
+    },
+    {
+        "id": "CVE-2021-23358",
+        "published": "2026-02-25T04:50:59",
+        "modified": null,
+        "cvss": "3.1",
+        "summary": "{\"document\":{\"aggregate_severity\":{\"namespace\":\"https:\\/\\/access.redhat.com\\/security\\/updates\\/classification\\/\",\"text\":\"Important\"},\"category\":\"csaf_security_advisory\",\"csaf_version\":\"2.0\",\"distribu...",
+        "href": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2021-23358"
+    },
+    {
+        "id": "CVE-2022-34749",
+        "published": "2026-02-25T04:50:59",
+        "modified": null,
+        "cvss": "3.1",
+        "summary": "{\"document\":{\"aggregate_severity\":{\"namespace\":\"https:\\/\\/access.redhat.com\\/security\\/updates\\/classification\\/\",\"text\":\"Important\"},\"category\":\"csaf_security_advisory\",\"csaf_version\":\"2.0\",\"distribu...",
+        "href": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2022-34749"
+    },
+    {
+        "id": "CVE-2024-11831",
+        "published": "2026-02-25T04:50:59",
+        "modified": null,
+        "cvss": "3.1",
+        "summary": "{\"document\":{\"aggregate_severity\":{\"namespace\":\"https:\\/\\/access.redhat.com\\/security\\/updates\\/classification\\/\",\"text\":\"Important\"},\"category\":\"csaf_security_advisory\",\"csaf_version\":\"2.0\",\"distribu...",
+        "href": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-11831"
+    },
+    {
+        "id": "CVE-2024-31884",
+        "published": "2026-02-25T04:50:59",
+        "modified": null,
+        "cvss": "3.1",
+        "summary": "{\"document\":{\"aggregate_severity\":{\"namespace\":\"https:\\/\\/access.redhat.com\\/security\\/updates\\/classification\\/\",\"text\":\"Important\"},\"category\":\"csaf_security_advisory\",\"csaf_version\":\"2.0\",\"distribu...",
+        "href": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-31884"
+    },
+    {
+        "id": "CVE-2024-47866",
+        "published": "2026-02-25T04:50:59",
+        "modified": null,
+        "cvss": "3.1",
+        "summary": "{\"document\":{\"aggregate_severity\":{\"namespace\":\"https:\\/\\/access.redhat.com\\/security\\/updates\\/classification\\/\",\"text\":\"Important\"},\"category\":\"csaf_security_advisory\",\"csaf_version\":\"2.0\",\"distribu...",
+        "href": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-47866"
+    },
+    {
+        "id": "CVE-2024-51744",
+        "published": "2026-02-25T04:50:59",
+        "modified": null,
+        "cvss": "3.1",
+        "summary": "{\"document\":{\"aggregate_severity\":{\"namespace\":\"https:\\/\\/access.redhat.com\\/security\\/updates\\/classification\\/\",\"text\":\"Important\"},\"category\":\"csaf_security_advisory\",\"csaf_version\":\"2.0\",\"distribu...",
+        "href": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-51744"
+    },
+    {
+        "id": "CVE-2024-55565",
+        "published": "2026-02-25T04:50:59",
+        "modified": null,
+        "cvss": "3.1",
+        "summary": "{\"document\":{\"aggregate_severity\":{\"namespace\":\"https:\\/\\/access.redhat.com\\/security\\/updates\\/classification\\/\",\"text\":\"Important\"},\"category\":\"csaf_security_advisory\",\"csaf_version\":\"2.0\",\"distribu...",
+        "href": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-55565"
+    },
+    {
+        "id": "CVE-2025-26791",
+        "published": "2026-02-25T04:50:59",
+        "modified": null,
+        "cvss": "3.1",
+        "summary": "{\"document\":{\"aggregate_severity\":{\"namespace\":\"https:\\/\\/access.redhat.com\\/security\\/updates\\/classification\\/\",\"text\":\"Important\"},\"category\":\"csaf_security_advisory\",\"csaf_version\":\"2.0\",\"distribu...",
+        "href": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-26791"
+    },
+    {
+        "id": "CVE-2025-52555",
+        "published": "2026-02-25T04:50:59",
+        "modified": null,
+        "cvss": "3.1",
+        "summary": "{\"document\":{\"aggregate_severity\":{\"namespace\":\"https:\\/\\/access.redhat.com\\/security\\/updates\\/classification\\/\",\"text\":\"Important\"},\"category\":\"csaf_security_advisory\",\"csaf_version\":\"2.0\",\"distribu...",
+        "href": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-52555"
+    },
+    {
+        "id": "CVE-2024-34156",
+        "published": "2026-02-25T04:50:59",
+        "modified": null,
+        "cvss": "3.1",
+        "summary": "{\"document\":{\"aggregate_severity\":{\"namespace\":\"https:\\/\\/access.redhat.com\\/security\\/updates\\/classification\\/\",\"text\":\"Important\"},\"category\":\"csaf_security_advisory\",\"csaf_version\":\"2.0\",\"distribu...",
+        "href": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-34156"
+    },
+    {
+        "id": "CVE-2024-45337",
+        "published": "2026-02-25T04:50:59",
+        "modified": null,
+        "cvss": "3.1",
+        "summary": "{\"document\":{\"aggregate_severity\":{\"namespace\":\"https:\\/\\/access.redhat.com\\/security\\/updates\\/classification\\/\",\"text\":\"Important\"},\"category\":\"csaf_security_advisory\",\"csaf_version\":\"2.0\",\"distribu...",
+        "href": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-45337"
+    },
+    {
+        "id": "CVE-2024-45338",
+        "published": "2026-02-25T04:50:59",
+        "modified": null,
+        "cvss": "3.1",
+        "summary": "{\"document\":{\"aggregate_severity\":{\"namespace\":\"https:\\/\\/access.redhat.com\\/security\\/updates\\/classification\\/\",\"text\":\"Important\"},\"category\":\"csaf_security_advisory\",\"csaf_version\":\"2.0\",\"distribu...",
+        "href": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-45338"
+    },
+    {
+        "id": "CVE-2025-12816",
+        "published": "2026-02-25T04:50:59",
+        "modified": null,
+        "cvss": "3.1",
+        "summary": "{\"document\":{\"aggregate_severity\":{\"namespace\":\"https:\\/\\/access.redhat.com\\/security\\/updates\\/classification\\/\",\"text\":\"Important\"},\"category\":\"csaf_security_advisory\",\"csaf_version\":\"2.0\",\"distribu...",
+        "href": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-12816"
+    },
+    {
+        "id": "CVE-2025-15284",
+        "published": "2026-02-25T04:50:59",
+        "modified": null,
+        "cvss": "3.1",
+        "summary": "{\"document\":{\"aggregate_severity\":{\"namespace\":\"https:\\/\\/access.redhat.com\\/security\\/updates\\/classification\\/\",\"text\":\"Important\"},\"category\":\"csaf_security_advisory\",\"csaf_version\":\"2.0\",\"distribu...",
+        "href": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-15284"
+    },
+    {
+        "id": "CVE-2025-66031",
+        "published": "2026-02-25T04:50:59",
+        "modified": null,
+        "cvss": "3.1",
+        "summary": "{\"document\":{\"aggregate_severity\":{\"namespace\":\"https:\\/\\/access.redhat.com\\/security\\/updates\\/classification\\/\",\"text\":\"Important\"},\"category\":\"csaf_security_advisory\",\"csaf_version\":\"2.0\",\"distribu...",
+        "href": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-66031"
+    },
+    {
+        "id": "CVE-2026-24049",
+        "published": "2026-02-25T04:50:59",
+        "modified": null,
+        "cvss": "3.1",
+        "summary": "{\"document\":{\"aggregate_severity\":{\"namespace\":\"https:\\/\\/access.redhat.com\\/security\\/updates\\/classification\\/\",\"text\":\"Important\"},\"category\":\"csaf_security_advisory\",\"csaf_version\":\"2.0\",\"distribu...",
+        "href": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-24049"
+    },
+    {
+        "id": "CVE-2022-30635",
+        "published": "2026-02-25T04:50:59",
+        "modified": null,
+        "cvss": "3.1",
+        "summary": "{\"document\":{\"aggregate_severity\":{\"namespace\":\"https:\\/\\/access.redhat.com\\/security\\/updates\\/classification\\/\",\"text\":\"Important\"},\"category\":\"csaf_security_advisory\",\"csaf_version\":\"2.0\",\"distribu...",
+        "href": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2022-30635"
+    },
+    {
+        "id": "CVE-2025-31133",
+        "published": "2026-02-25T04:50:58",
+        "modified": null,
+        "cvss": "3.16",
+        "summary": "{\"document\":{\"aggregate_severity\":{\"namespace\":\"https:\\/\\/access.redhat.com\\/security\\/updates\\/classification\\/\",\"text\":\"Important\"},\"category\":\"csaf_security_advisory\",\"csaf_version\":\"2.0\",\"distribu...",
+        "href": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-31133"
+    },
+    {
+        "id": "CVE-2025-53547",
+        "published": "2026-02-25T04:50:58",
+        "modified": null,
+        "cvss": "2.14",
+        "summary": "{\"document\":{\"aggregate_severity\":{\"namespace\":\"https:\\/\\/access.redhat.com\\/security\\/updates\\/classification\\/\",\"text\":\"Important\"},\"category\":\"csaf_security_advisory\",\"csaf_version\":\"2.0\",\"distribu...",
+        "href": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-53547"
+    },
+    {
+        "id": "CVE-2025-68156",
+        "published": "2026-02-25T04:50:58",
+        "modified": null,
+        "cvss": "2.14",
+        "summary": "{\"document\":{\"aggregate_severity\":{\"namespace\":\"https:\\/\\/access.redhat.com\\/security\\/updates\\/classification\\/\",\"text\":\"Important\"},\"category\":\"csaf_security_advisory\",\"csaf_version\":\"2.0\",\"distribu...",
+        "href": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-68156"
+    },
+    {
+        "id": "CVE-2025-7195",
+        "published": "2026-02-25T04:50:58",
+        "modified": null,
+        "cvss": "2.14",
+        "summary": "{\"document\":{\"aggregate_severity\":{\"namespace\":\"https:\\/\\/access.redhat.com\\/security\\/updates\\/classification\\/\",\"text\":\"Important\"},\"category\":\"csaf_security_advisory\",\"csaf_version\":\"2.0\",\"distribu...",
+        "href": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-7195"
+    },
+    {
+        "id": "CVE-2025-58190",
+        "published": "2026-02-25T04:50:57",
+        "modified": null,
+        "cvss": "2.9",
+        "summary": "{\"document\":{\"aggregate_severity\":{\"namespace\":\"https:\\/\\/access.redhat.com\\/security\\/updates\\/classification\\/\",\"text\":\"Important\"},\"category\":\"csaf_security_advisory\",\"csaf_version\":\"2.0\",\"distribu...",
+        "href": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-58190"
+    },
+    {
+        "id": "CVE-2024-25621",
+        "published": "2026-02-25T04:50:57",
+        "modified": null,
+        "cvss": "3.26",
+        "summary": "{\"document\":{\"aggregate_severity\":{\"namespace\":\"https:\\/\\/access.redhat.com\\/security\\/updates\\/classification\\/\",\"text\":\"Important\"},\"category\":\"csaf_security_advisory\",\"csaf_version\":\"2.0\",\"distribu...",
+        "href": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-25621"
+    },
+    {
+        "id": "CVE-2025-66490",
+        "published": "2026-02-25T04:50:57",
+        "modified": null,
+        "cvss": "3.26",
+        "summary": "{\"document\":{\"aggregate_severity\":{\"namespace\":\"https:\\/\\/access.redhat.com\\/security\\/updates\\/classification\\/\",\"text\":\"Important\"},\"category\":\"csaf_security_advisory\",\"csaf_version\":\"2.0\",\"distribu...",
+        "href": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-66490"
+    }
+]

@@ -1,0 +1,16 @@
+[
+    {
+        "name": "Dhruv Singh",
+        "email": "10xdhruv@gmail.com",
+        "mobile": "9012790797",
+        "password": "$2y$10$Tg9blsQpfNtKDotnn8HFMOA5PCyJ3wpbhVMwhqMjyrIBLZQ6L1WkS",
+        "created": 1771991449
+    },
+    {
+        "name": "Tarun",
+        "email": "tarun@gmail.com",
+        "mobile": "8587075704",
+        "password": "$2y$10$TAVxeSGgggWz2lTWLm1yfuooUx8ccY.DgG.0CBaBqqlqNb3MvEkuS",
+        "created": 1771992054
+    }
+]
